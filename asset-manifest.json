@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/forec_react_github/static/css/main.48c14050.css",
+    "main.js": "/forec_react_github/static/js/main.fd6cf874.js",
+    "static/js/453.3cc4798b.chunk.js": "/forec_react_github/static/js/453.3cc4798b.chunk.js",
+    "static/media/logo.svg": "/forec_react_github/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/forec_react_github/index.html",
+    "main.48c14050.css.map": "/forec_react_github/static/css/main.48c14050.css.map",
+    "main.fd6cf874.js.map": "/forec_react_github/static/js/main.fd6cf874.js.map",
+    "453.3cc4798b.chunk.js.map": "/forec_react_github/static/js/453.3cc4798b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.48c14050.css",
+    "static/js/main.fd6cf874.js"
+  ]
+}
